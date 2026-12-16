@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Items | CampusFind</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="explore.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">C</span>
+            CampusFind
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore Items</a>
+            <a href="index.html#how-it-works">How It Works</a>
+            <a href="index.html#myReports">My Reports</a>
+            <a href="index.html#myClaims">My Claims</a>
+            <a href="index.html#adminDashboard">Admin Dashboard</a>
+        </nav>
+
+        <a href="index.html" class="btn btn-primary">
+            + Report Item
+        </a>
+    </header>
+
+    <main>
+        <section class="explore-section section" id="explore">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">THE COMMUNITY BOARD</span>
+                    <h2>Explore Items</h2>
+                    <p>Someone may have found what you're looking for.</p>
+                </div>
+
+                <a href="report-item.html" class="btn btn-primary">
+                    + Report an Item
+                </a>
+            </div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search wallet, ID card, headphones..."
+                >
+                <button id="searchButton">Search</button>
+            </div>
+
+            <div class="filter-row">
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="All">
+                        All Items
+                    </button>
+                    <button class="filter-btn" data-filter="Lost">
+                        Lost
+                    </button>
+                    <button class="filter-btn" data-filter="Found">
+                        Found
+                    </button>
+                    <button class="filter-btn" data-filter="Reunited">
+                        Reunited
+                    </button>
+                </div>
+
+                <select id="categoryFilter">
+                    <option value="All">All Categories</option>
+                    <option value="ID Cards">ID Cards</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Bags">Bags</option>
+                    <option value="Books">Books</option>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="items-grid" id="itemsGrid"></div>
+
+            <div class="empty-state" id="emptyState" hidden>
+                <div>🔍</div>
+                <h3>No matching items found</h3>
+                <p>Try another search.</p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">C</span>
+            CampusFind
+        </a>
+        <p>Helping campus belongings find their way home.</p>
+        <span>Web Technology Project · 2026</span>
+    </footer>
+<!-- Item Details Popup -->
+<div class="details-modal" id="detailsModal">
+    <div class="details-content">
+
+        <button class="close-details" id="closeDetails">
+            &times;
+        </button>
+
+        <span class="eyebrow">ITEM INFORMATION</span>
+
+        <h2 id="detailName">Item Name</h2>
+
+        <p><strong>Status:</strong> <span id="detailStatus"></span></p>
+
+        <p><strong>Category:</strong> <span id="detailCategory"></span></p>
+
+        <p><strong>Location:</strong> <span id="detailLocation"></span></p>
+
+        <p><strong>Date:</strong> <span id="detailDate"></span></p>
+
+        <p><strong>Description:</strong></p>
+        <p id="detailDescription"></p>
+
+    </div>
+</div>
+</body>
+</html>
