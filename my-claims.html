@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Claims | CampusFind</title>
+     <link rel="stylesheet" href="style.css">
+      <script src="protect.js" defer></script>
+    <script src="my-claims.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">Campus<span>Find</span></div>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="explore.html">Explore Items</a>
+                <a href="my-claims.html" class="active">My Claims</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="my-claims-page">
+
+        <section class="claims-hero">
+            <span class="eyebrow">STUDENT DASHBOARD</span>
+
+            <h1>My <span>Claims</span></h1>
+
+            <p>
+                Track the status of your claim requests
+                and stay updated on your items.
+            </p>
+        </section>
+
+        <section class="claims-container">
+
+            <div class="claims-summary">
+                <div class="summary-card">
+                    <h3>Total Claims</h3>
+                    <span id="totalClaims">0</span>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Pending</h3>
+                    <span id="pendingClaims">0</span>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Approved</h3>
+                    <span id="approvedClaims">0</span>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Rejected</h3>
+                    <span id="rejectedClaims">0</span>
+                </div>
+            </div>
+
+            <div class="claims-heading">
+                <h2>My Claim Requests</h2>
+                <p>All your submitted claim requests are listed below.</p>
+            </div>
+
+            <div id="myClaimsList" class="my-claims-list"></div>
+
+            <div id="claimsEmptyState" class="claims-empty" hidden>
+                <div class="empty-icon">📋</div>
+                <h3>No Claims Yet</h3>
+                <p>You have not submitted any claim requests yet.</p>
+
+                <a href="explore.html" class="claims-explore-btn">
+                    Explore Items
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 CampusFind — Lost and Found Portal</p>
+    </footer>
+
+</body>
+</html>

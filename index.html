@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusFind | Lost & Found Portal</title>
+    <meta name="description" content="Find lost belongings and report found items on your university campus.">
+    <link rel="stylesheet" href="style.css">
+     <script src="protect.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="logout.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">C</span>
+            CampusFind
+        </a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore Items</a>
+            <a href="how-it-work.html">How It Works</a>
+            <a href="my-reports.html" id="myReportsLink">My Reports</a>
+            <a href="my-claims.html">My Claims</a>
+            <a href="admin.html">Admin Dashboard</a>
+
+        </nav>
+
+       <a href="report-item.html" class="btn btn-primary nav-button" id="openReport">
+    + Report Item
+</a>
+    <button type="button" id="logoutBtn" class="btn btn-light">
+    Logout
+</button>
+    </header>
+
+    <main>
+        <div id="pageContent">
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">YOUR CAMPUS, CONNECTED</span>
+
+                <h1>Lost something?<br>
+                    <span>Let's find it.</span>
+                </h1>
+
+                <p class="hero-description">
+                    A little help from your campus community can bring
+                    your lost belongings back home.
+                </p>
+                
+<!-- Search Bar -->
+<div class="hero-search">
+    <span class="search-icon">⌕</span>
+
+    <input
+        type="text"
+        id="itemSearch"
+        placeholder="Search for items (e.g. bag, phone, book...)"
+    >
+
+    <button type="button" onclick="searchItems()">
+        Search <span>➜</span>
+    </button>
+</div>
+
+
+                <div class="hero-actions">
+                    <a href="explore.html" class="btn btn-primary">
+                        Find an Item ↗
+                    </a>
+                    <a href="report-item.html" class="btn btn-light" id="heroReport">
+                         Report Lost / Found
+                    </a>
+                  
+                </div>
+
+                <div class="trust-note">
+                    <span class="trust-dot"></span>
+                    Made for your campus community
+                </div>
+            </div>
+  
+             <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="hero-card main-visual-card">
+                    <div class="illustration">🎒</div>
+                    <span class="mini-label">GOOD NEWS!</span>
+                    <h3>Your campus can help.</h3>
+                    <p>Report it. Find it. Reunite.</p>
+                </div> 
+
+                <div class="floating-card floating-top">
+                    <span class="float-icon purple">✓</span>
+                    <div>
+                        <strong>Community powered</strong>
+                        <small>Students helping students</small>
+                    </div>
+                </div>
+
+                <div class="floating-card floating-bottom">
+                    <span class="float-icon yellow">✦</span>
+                    <div>
+                        <strong>Every item matters</strong>
+                        <small>Small things, big relief</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+<!-- Campus Benefits Section -->
+<section class="campus-benefits">
+
+    <div class="benefit-item">
+        <div class="benefit-icon icon-shield">🛡️</div>
+        <h4>Safe &amp; Trusted</h4>
+        <p>Verified campus community</p>
+    </div>
+
+    <div class="benefit-item">
+        <div class="benefit-icon icon-people">👥</div>
+        <h4>Quick Matches</h4>
+        <p>Find items faster</p>
+    </div>
+
+    <div class="benefit-item">
+        <div class="benefit-icon icon-heart">♡</div>
+        <h4>Help Each Other</h4>
+        <p>Stronger campus bond</p>
+    </div>
+
+    <div class="benefit-item">
+        <div class="benefit-icon icon-leaf">🌱</div>
+        <h4>For a Better Campus</h4>
+        <p>Less lost, more found</p>
+    </div>
+
+</section>
+</div>
+</main>
+</body>
+</html>
+
+         
+
+
+
+
+                            

@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Reports | CampusFind</title>
+    <link rel="stylesheet" href="style.css">
+     <script src="protect.js" defer></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Campus<span>Find</span></div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore Items</a>
+            <a href="report-item.html">Report Item</a>
+            <a href="my-reports.html" class="active">My Reports</a>
+            <a href="my-claims.html">My Claims</a>
+        </div>
+    </nav>
+
+    <section class="my-reports-page">
+
+        <div class="my-reports-header">
+            <p class="section-tag">YOUR ACTIVITY</p>
+            <h1>My <span>Reports</span></h1>
+            <p>Manage and track the items you have reported on campus.</p>
+        </div>
+
+        <div class="my-reports-stats">
+            <div class="report-stat-card">
+                <h3 id="totalReports">0</h3>
+                <p>Total Reports</p>
+            </div>
+
+            <div class="report-stat-card">
+                <h3 id="lostReports">0</h3>
+                <p>Lost Items</p>
+            </div>
+
+            <div class="report-stat-card">
+                <h3 id="foundReports">0</h3>
+                <p>Found Items</p>
+            </div>
+        </div>
+
+        <div class="my-reports-content">
+            <div class="my-reports-title">
+                <h2>My Reported Items</h2>
+                <a href="report-item.html" class="btn btn-primary">
+                    + Report New Item
+                </a>
+            </div>
+            <div class="report-filters">
+    <button class="filter-btn active" data-filter="All">All Reports</button>
+    <button class="filter-btn" data-filter="Lost">Lost Items</button>
+    <button class="filter-btn" data-filter="Found">Found Items</button>
+</div>
+<div class="report-search">
+    <span class="search-icon">⌕</span>
+
+    <input
+        type="text"
+        id="myReportsSearch"
+        placeholder="Search your reports by item name..."
+    >
+</div>
+<div id="myReportsEmpty" class="empty-state">
+    <div class="empty-icon">
+        <img src="images/empty-box.png" alt="No Reports">
+    </div>
+
+    <h3>No Reports Yet</h3>
+    <p>Your reported items will appear here.</p>
+
+    <a href="report-item.html" class="btn btn-primary">
+        Report Your First Item
+    </a>
+</div>
+<div id="myReportsGrid" class="reports-grid"></div>
+
+    </section>
+
+    <script src="my-reports.js"></script>
+</body>
+</html>

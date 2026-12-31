@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Item | CampusFind</title>
+
+    <link rel="stylesheet" href="style.css">
+     <script src="protect.js" defer></script>
+    <script src="report-item.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">Campus<span>Find</span></div>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="explore.html">Explore Items</a>
+                <a href="my-claims.html">My Claims</a>
+                <a href="report-item.html" class="active">Report Item</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="report-page">
+
+        <section class="report-hero">
+            <span class="eyebrow">CAMPUS COMMUNITY</span>
+            <h1>Report an <span>Item</span></h1>
+            <p>Lost something or found something? Let your campus community help.</p>
+        </section>
+
+        <section class="report-form-container">
+
+            <form id="reportItemForm">
+
+                <h2>Item Information</h2>
+                <p class="form-intro">Fill in the details below to submit your report.</p>
+
+                <div class="form-group">
+                    <label for="itemName">Item Name</label>
+                    <input type="text" id="itemName" placeholder="e.g. Black Backpack" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemType">Report Type</label>
+                    <select id="itemType" required>
+                        <option value="">Select Report Type</option>
+                        <option value="Lost">Lost Item</option>
+                        <option value="Found">Found Item</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemCategory">Category</label>
+                    <select id="itemCategory" required>
+                        <option value="">Select Category</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="ID Cards">ID Cards</option>
+                        <option value="Bags">Bags</option>
+                        <option value="Books">Books</option>
+                        <option value="Accessories">Accessories</option>
+                        <option value="Clothing">Clothing</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemLocation">Location</label>
+                    <input type="text" id="itemLocation" placeholder="Where was it lost or found?" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemDate">Date</label>
+                    <input type="date" id="itemDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemDescription">Description</label>
+                    <textarea id="itemDescription" rows="5" placeholder="Describe the item and any important details..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemImage">Item Photo (Optional)</label>
+                    <input type="file" id="itemImage" accept="image/*">
+                </div>
+
+                <button type="submit" class="report-submit-btn">
+                    Submit Report
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 CampusFind — Lost and Found Portal</p>
+    </footer>
+
+</body>
+</html>
